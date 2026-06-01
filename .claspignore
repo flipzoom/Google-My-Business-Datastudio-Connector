@@ -1,0 +1,10 @@
+# Push only the connector source to Apps Script
+**/**
+!appsscript.json
+!Code.gs
+!Auth.gs
+!Schema.gs
+!Query.gs
+!Filters.gs
+!Api.gs
+!Util.gs

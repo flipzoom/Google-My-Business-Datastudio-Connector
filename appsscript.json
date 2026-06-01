@@ -1,0 +1,21 @@
+{
+  "timeZone": "Europe/Berlin",
+  "dependencies": {},
+  "exceptionLogging": "STACKDRIVER",
+  "runtimeVersion": "V8",
+  "oauthScopes": [
+    "https://www.googleapis.com/auth/business.manage",
+    "https://www.googleapis.com/auth/script.external_request",
+    "https://www.googleapis.com/auth/userinfo.email"
+  ],
+  "dataStudio": {
+    "name": "GMB Statistics",
+    "logoUrl": "https://www.gstatic.com/images/branding/product/2x/maps_96dp.png",
+    "company": "flipzoom",
+    "companyUrl": "https://flipzoom.de",
+    "addonUrl": "https://developers.google.com/my-business/reference/performance/rest",
+    "supportUrl": "https://developers.google.com/my-business/reference/performance/rest",
+    "description": "Fetches Google Business Profile performance metrics (calls, website clicks, Maps impressions) for a single location.",
+    "sources": []
+  }
+}
